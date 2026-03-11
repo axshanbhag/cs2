@@ -2,6 +2,7 @@
 #include "Numbers.h"
 // preprocessor directive
 #include <iostream>
+#include <string>
 using namespace std;
 // define static arrays of string objects
 string Numbers::lessThan20[20] = {"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"};
