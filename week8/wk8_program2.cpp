@@ -62,7 +62,7 @@ int main() {
         // prompt user if they would like to repeat
         cout << "Run again? (Y/N): ";
         cin >> runAgain;        
-        cin.ignore(numeric_limits<std::streamsize>::max(), '\n');
+        cin.ignore();
     } while (runAgain == 'Y' || runAgain == 'y');
     cout << "Program terminated.";
     return 0;
