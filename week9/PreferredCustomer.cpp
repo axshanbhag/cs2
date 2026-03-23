@@ -5,7 +5,7 @@ PreferredCustomer::PreferredCustomer() : CustomerData() {
     purchasesAmount = 0.0;
     discountLevel = 0.0;
 }
-// define member function to determine dicsouns
+// define member function to determine discount
 void PreferredCustomer::updateDiscountLevel() {
     if (purchasesAmount >= 2000.0) {
         discountLevel = 0.10;
@@ -19,7 +19,7 @@ void PreferredCustomer::updateDiscountLevel() {
         discountLevel = 0.00;
     }
 }
-// define member function to set purhcase amount and discount level
+// define member function to set purchase amount and discount level
 void PreferredCustomer::setPurchasesAmount(double amount) {
     if (amount >= 0) {
         purchasesAmount = amount;
