@@ -18,6 +18,6 @@ int main() {
     cout << "Enter two numbers separated by a space: ";
     cin >> num1 >> num2;
     // print results
-    cout << num1 << " * " << num2 << " = " << multiply(num1, num2);
+    cout << num1 << " * " << num2 << " = " << multiply(num1, num2) << endl;
     return 0;
 }
