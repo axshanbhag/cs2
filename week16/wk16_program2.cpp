@@ -13,6 +13,6 @@ int main() {
     // prompt the user for a number
     cout << "Enter a number greater than or equal to 1 to calculate the sum of all integers up to your inputted integer: ";
     cin >> number;
-    cout << "Sum = " << sum(number);
+    cout << "Sum = " << sum(number) << endl;
     return 0;
 }
