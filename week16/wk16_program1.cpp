@@ -5,6 +5,7 @@ int multiply(int x, int y) {
     if (y <= 0) {
         return 0;
     } else {
+        // recursive call that demonstrates repeated addition
         return x + multiply(x, y-1);
     }
 }
